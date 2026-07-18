@@ -1,0 +1,9 @@
+# Log — decisions & learnings
+
+<!-- Add an entry whenever a non-obvious decision is made or a lesson is learned.
+     This is what keeps async work coherent: the "why" survives the moment. -->
+
+## <YYYY-MM-DD> — <short title>
+- **Decision / learning:** ...
+- **Why:** ...
+- **Alternatives considered:** ...
