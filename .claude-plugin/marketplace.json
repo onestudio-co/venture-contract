@@ -1,0 +1,23 @@
+{
+  "name": "onestudio",
+  "owner": {
+    "name": "OneStudio",
+    "email": "info@onestudio.co"
+  },
+  "metadata": {
+    "description": "OneStudio Claude Code plugins."
+  },
+  "plugins": [
+    {
+      "name": "venture",
+      "source": "./plugins/venture",
+      "description": "Instantiate and maintain a Venture Contract (VENTURE.md + .venture/) in any project — the standard for async, autonomous venture work. Provides /venture:init.",
+      "version": "0.1.0",
+      "author": { "name": "OneStudio", "email": "info@onestudio.co" },
+      "homepage": "https://github.com/onestudio-co/venture-contract",
+      "repository": "https://github.com/onestudio-co/venture-contract",
+      "license": "MIT",
+      "keywords": ["venture", "contract", "autonomy", "okr", "kpi", "north-star"]
+    }
+  ]
+}

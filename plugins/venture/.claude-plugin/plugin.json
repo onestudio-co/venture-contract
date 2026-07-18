@@ -1,0 +1,10 @@
+{
+  "name": "venture",
+  "description": "Venture Contract — instantiate and maintain the venture standard (VENTURE.md + .venture/) in any project so humans and agents can work async, autonomously, and focused.",
+  "version": "0.1.0",
+  "author": { "name": "OneStudio", "email": "info@onestudio.co" },
+  "homepage": "https://github.com/onestudio-co/venture-contract",
+  "repository": "https://github.com/onestudio-co/venture-contract",
+  "license": "MIT",
+  "keywords": ["venture", "contract", "autonomy", "okr", "kpi", "north-star"]
+}

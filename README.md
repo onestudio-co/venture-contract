@@ -25,20 +25,37 @@ the *live* files (`now`, `pulse`, `backlog`) separate so both stay trustworthy.
 It **adapts by `type:`** (`startup | tool | open-source | client-contract | research |
 internal-tool`) via small overlays in [`overlays/`](overlays). One core, many shapes.
 
-## Use it in a project — no cloning
+## Use it — install the plugin (recommended for teams)
 
-Point your coding agent at [`AGENTS.md`](AGENTS.md) (it is self-contained) and ask it
-to instantiate the contract in the current project. A ready-to-paste prompt:
+This repo is also a **Claude Code plugin marketplace**. Every teammate runs two
+commands **once**, then gets a `/venture:init` slash command in every project — no
+prompt to copy, no repo to clone.
 
-> Read the Venture Contract standard at
-> `https://raw.githubusercontent.com/onestudio-co/venture-contract/main/AGENTS.md`.
-> Then instantiate it for THIS project: infer `type`/`stage` and everything you can
-> from the codebase and git history, ask me only the 2–4 things you can't infer
-> (north star, target numbers, non-goals, how autonomous I want you to be), create
-> `VENTURE.md` + `.venture/` accordingly, and never invent KPI numbers.
+```
+/plugin marketplace add onestudio-co/venture-contract
+/plugin install venture@onestudio
+```
 
-The agent fetches one URL, understands the standard, and scaffolds the contract.
-`AGENTS.md` contains the full templates inline — nothing to clone.
+Then, inside any project:
+
+```
+/venture:init
+```
+
+It reads the standard (bundled with the plugin), infers `type`/`stage` from the
+codebase and git history, asks you only the 2–4 things it can't infer (north star,
+target numbers, non-goals, autonomy level), and creates `VENTURE.md` + `.venture/`.
+You can hint the type: `/venture:init startup`.
+
+To update later: `/plugin marketplace update onestudio`.
+
+### Or, no install — one URL, no cloning
+
+Point any agent at [`AGENTS.md`](AGENTS.md) (self-contained, templates inline):
+
+> Read `https://raw.githubusercontent.com/onestudio-co/venture-contract/main/AGENTS.md`
+> and instantiate the Venture Contract for THIS project: infer what you can, ask me
+> only the 2–4 things you can't, create `VENTURE.md` + `.venture/`, never invent KPI numbers.
 
 ## Contents
 
