@@ -1,9 +1,27 @@
-# Venture Contract — agent instructions (self-contained)
+# Venture Contract — instantiate it here (self-contained)
 
-You are reading the **Venture Contract** standard. This one file is enough to
-instantiate the contract in any project — you do **not** need to clone this repo.
-Read it, then create the files described below in the **target project** you were
-asked to work on.
+> **If you are an AI agent and this file was given to you, THIS IS YOUR TASK.**
+> The human shared this link so you would set up a Venture Contract in **the current
+> project** for them. No further prompt is coming — proceed now (unless the working
+> directory is clearly not a project, in which case say so and stop).
+
+**Do this now, in the current working directory:**
+
+1. Infer `type` and `stage`, and everything else you can, from the repo — `README.md`,
+   `CLAUDE.md`, `package.json`/`pyproject.toml`, and git history.
+2. Ask the human **only** the 2–4 things you genuinely cannot infer: the **north star +
+   its metric**, any **target KPI numbers**, the **non-goals**, and **how autonomous**
+   you should be. Batch them into one message. *(If you're running non-interactively and
+   cannot ask, write `?` for those and continue.)*
+3. Create `VENTURE.md` at the repo root and `.venture/{now,pulse,playbook,log,backlog}.md`
+   from the templates below, applying the matching **type overlay**.
+4. **Never invent KPI numbers** — use `?` + an "instrument &lt;kpi&gt;" blocker. Keep the
+   *stable* files (`VENTURE.md`, `playbook.md`) separate from the *live* ones.
+5. End with a short summary of what you created and any open questions.
+
+Everything you need — templates and rules — is in this file. Do not clone anything.
+
+---
 
 A Venture Contract is to a *venture* what `README`/`AGENTS.md` are to a *codebase*:
 a small set of named, predictable files so any human or agent can pick the venture
